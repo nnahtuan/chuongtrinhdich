@@ -1,0 +1,12 @@
+PROGRAM SumDemo;
+VAR a : INTEGER;
+    b : INTEGER;
+    c : INTEGER;
+BEGIN
+  a := sum 9, 8, 7, 6;
+  b := sum (4 * 5), (6 + 6);
+  c := sum 11, (sum 12, 2), 13;
+  CALL WRITEI(a); CALL WRITELN;
+  CALL WRITEI(b); CALL WRITELN;
+  CALL WRITEI(c); CALL WRITELN
+END.

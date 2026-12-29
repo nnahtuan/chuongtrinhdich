@@ -1,0 +1,5 @@
+*.o
+/kplc
+/kplrun
+*.exe
+conversation.txt
